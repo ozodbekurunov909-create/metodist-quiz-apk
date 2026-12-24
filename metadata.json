@@ -1,0 +1,6 @@
+{
+  "name": "Metodist",
+  "description": "O'quv materiallaridan (PDF, DOCX, PPTX, OCR) aniq manbali aralash test va mazmuniy savol-javoblar tuzuvchi metodik platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
